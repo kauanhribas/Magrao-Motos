@@ -5,5 +5,5 @@
 
     require_once root_path . "pg_home/section1.php";
 
-    require_once root_path . "footer.php"
+    require_once root_path . "footer.php";
 ?>

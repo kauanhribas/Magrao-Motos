@@ -11,8 +11,8 @@
                             <?php
                                 if ($pagina == "services.php") {
                                     echo "
-                                        <a href='" . root_url . "actions.php' class='btn'>
-                                            AÇÕES
+                                        <a href='" . root_url . "index.php' class='btn'>
+                                            HOME
                                         </a>
                                     ";
                                 }
@@ -31,7 +31,7 @@
                     <div class="col-4">
                         <div>
                             <?php
-                                if ($pagina != "index.php") {
+                                if ($pagina == "actions.php") {
                                     echo "
                                         <a href='" . root_url . "index.php' class='btn'>
                                             HOME
@@ -55,8 +55,8 @@
                             <?php
                                 if ($pagina == "reports.php") {
                                     echo "
-                                        <a href='" . root_url . "actions.php' class='btn'>
-                                            AÇÕES
+                                        <a href='" . root_url . "index.php' class='btn'>
+                                            HOME
                                         </a>
                                     ";
                                 }
